@@ -5,7 +5,7 @@ import os
 
 print("path: ",os.path.dirname(sys.executable))
 import PySimpleGUI as sg
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from docx.shared import Mm, Inches, Pt, RGBColor
 from docx import Document
 
